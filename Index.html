@@ -17,7 +17,17 @@
             </span>
         </a>
 
-        <nav aria-label="Main navigation">
+        <button class="menu-toggle" type="button"
+                aria-expanded="false"
+                aria-controls="primary-navigation"
+                aria-label="Open navigation">
+            <span class="menu-icon" aria-hidden="true">
+                <span></span><span></span><span></span>
+            </span>
+            Menu
+        </button>
+
+        <nav id="primary-navigation" aria-label="Main navigation">
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#admission">Admission</a></li>
@@ -172,6 +182,110 @@
         </div>
     </section>
 
+<section class="news-section" id="latest-news">
+    <a class="show-more" href="#latest-news">Show More</a>
+    <h1>Latest News</h1>
+</section>
+<section class="news-cards" aria-label="Latest news stories">
+    <article class="card1">
+        <p class="card-date">Thursday 31 May 2035</p>
+        <h2>New Auditorium at Woodsmith to Launch Next Fall</h2>
+        <p class="card-description">
+            This item is connected to a text field in your content collection.
+            Double click to add your own content. Click the Content Manager
+            icon on the add panel to your left.
+        </p>
+        <a class="card-button" href="#auditorium-news">Read More</a>
+    </article>
+
+    <article class="card1">
+        <p class="card-date">Monday 30 April 2035</p>
+        <h2>Woodsmith Community Summit</h2>
+        <p class="card-description">
+            This item is connected to a text field in your content collection.
+            Double click to add your own content. Click the Content Manager
+            icon on the add panel to your left.
+        </p>
+        <a class="card-button" href="#summit-news">Read More</a>
+    </article>
+    <article class="card1">
+    <p class="card-date">Thursday 1 March 2035</p>
+    <h2>Woodsmith Receives a New Accreditation</h2>
+    <p class="card-description">
+        This item is connected to a text field in your content collection.
+        Double click to add your own content. Click the Content Manager
+        icon on the add panel to your left.
+    </p>
+    <a class="card-button" href="#accreditation-news">Read More</a>
+</article>
+</section>
+
     </main>
+    <footer class="site-footer">
+    <div class="footer-brand">
+        <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+        <strong>WOODSMITH</strong>
+        <span>Regional School</span>
+    </div>
+
+    <nav class="footer-links" aria-label="School links">
+        <a href="#programs">Programs</a>
+        <a href="#request-info">Request Info</a>
+        <a href="#faculty">Faculty & Staff</a>
+        <a href="#alumni">Alumni</a>
+        <a href="#school">Our School</a>
+        <a href="#visit">Visit</a>
+    </nav>
+
+    <nav class="footer-links" aria-label="More links">
+        <a href="#contact">Contact</a>
+        <a href="#after-hours">After Hours</a>
+        <a href="#athletics">Athletics</a>
+        <a href="#events">News & Events</a>
+        <a href="#support">Support</a>
+        <a href="#map">Map</a>
+    </nav>
+
+    <div class="footer-contact">
+        <p>500 Terry Francine Street</p>
+        <p>San Francisco, CA 94158</p>
+        <p>Phone: 123-456-7890</p>
+        <div class="footer-socials" aria-label="Social media">
+            <a href="#facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#twitter" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </div>
+</footer>
+<script>
+    const header = document.querySelector(".school-nav");
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector("#primary-navigation");
+
+    function closeMenu() {
+        header.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation");
+    }
+
+    menuToggle.addEventListener("click", () => {
+        const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+        header.classList.toggle("is-open", !isOpen);
+        menuToggle.setAttribute("aria-expanded", String(!isOpen));
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Open navigation" : "Close navigation"
+        );
+    });
+
+    navigation.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") closeMenu();
+    });
+</script>
 </body>
 </html
