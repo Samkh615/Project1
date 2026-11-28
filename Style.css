@@ -393,3 +393,191 @@ a:focus-visible {
     color: #fff;
     background: #4058b9;
 }
+
+@media (max-width: 1000px) {
+    .school-nav {
+        grid-template-columns: minmax(250px, 30%) minmax(0, 1fr);
+    }
+
+    .brand {
+        gap: 14px;
+        padding: 20px;
+    }
+
+    .brand-copy strong {
+        font-size: 1.35rem;
+    }
+
+    .brand-copy > span {
+        font-size: 1rem;
+    }
+
+    .school-nav nav {
+        padding: 16px 24px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 14px 22px;
+    }
+
+    .nav-links a {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 800px) {
+    .school-nav {
+        grid-template-columns: 1fr;
+    }
+
+    .brand {
+        justify-content: center;
+    }
+
+    .page-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .side-nav {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        padding: 12px 20px;
+        gap: 12px;
+    }
+
+    .side-link {
+        min-height: 120px;
+        gap: 10px;
+        border: 0;
+        border-bottom: 2px solid #4058b9;
+        font-size: 1rem;
+    }
+
+    .side-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 1.4rem;
+    }
+
+    .welcome {
+        min-height: 260px;
+        padding: 48px clamp(24px, 8vw, 64px);
+    }
+
+    .intro-copy {
+        padding: 48px clamp(24px, 8vw, 64px);
+    }
+
+    .photo-slideshow {
+        min-height: 420px;
+    }
+
+    .events-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 24px;
+    }
+
+    .event-info {
+        padding-right: 4%;
+        padding-left: 4%;
+    }
+}
+
+@media (max-width: 600px) {
+    .school-nav nav {
+        padding: 14px 16px;
+    }
+
+    .nav-links {
+        gap: 12px 18px;
+    }
+
+    .login-item {
+        gap: 8px;
+    }
+
+    .avatar {
+        width: 28px;
+        height: 28px;
+        flex-basis: 28px;
+    }
+
+    .avatar::before {
+        left: 9px;
+    }
+
+    .avatar::after {
+        left: 4px;
+    }
+
+    .hero {
+        min-height: 65svh;
+        padding: 56px 24px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.5rem, 10vw, 3.5rem);
+    }
+
+    .hero p {
+        max-width: 24rem;
+    }
+
+    .side-nav {
+        padding: 10px 12px;
+        gap: 8px;
+    }
+
+    .side-link {
+        min-height: 108px;
+        gap: 8px;
+        font-size: 0.9rem;
+    }
+
+    .welcome {
+        min-height: 220px;
+        padding: 40px 24px;
+    }
+
+    .welcome h2 {
+        font-size: clamp(2rem, 8vw, 2.5rem);
+    }
+
+    .intro-grid {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 0;
+    }
+
+    .intro-copy {
+        gap: 20px;
+        padding: 40px 24px;
+        font-size: 1.1rem;
+    }
+
+    .photo-slideshow {
+        min-height: 320px;
+    }
+
+    .events-section {
+        padding: 44px 20px 60px;
+    }
+
+    .events-section h2 {
+        margin-bottom: 36px;
+    }
+
+    .events-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 36px;
+    }
+
+    .event-info {
+        padding: 20px 0 0;
+    }
+
+    .register-link {
+        min-height: 56px;
+        margin-top: 28px;
+    }
+}
