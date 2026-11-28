@@ -29,14 +29,57 @@
 
         <nav id="primary-navigation" aria-label="Main navigation">
             <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#admission">Admission</a></li>
-                <li><a href="#programs">Learning</a></li>
+               <li class="has-dropdown">
+    <a href="#about">About</a>
+    <ul class="dropdown">
+        <li><a href="#about">Our School</a></li>
+        <li><a href="#faculty">Faculty & Staff</a></li>
+        <li><a href="#alumni">Alumni</a></li>
+    </ul>
+</li>
+              <li class="has-dropdown">
+    <a href="#admission">Admission</a>
+    <ul class="dropdown">
+        <li><a href="#request-info">Request Info</a></li>
+        <li><a href="#visit">Visit</a></li>
+    </ul>
+</li>
+                <li class="has-dropdown">
+    <a href="#programs">Learning</a>
+    <ul class="dropdown">
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#after-hours">After Hours</a></li>
+        <li><a href="#athletics">Athletics</a></li>
+    </ul>
+</li>
                 <li><a href="#events">News & Events</a></li>
                 <li><a href="#contact">Contact</a></li>
                 <li class="login-item">
-                    <span class="avatar" aria-hidden="true"></span>
-                    <a href="#login">Log In</a>
+    <span class="avatar" aria-hidden="true"></span>
+
+    <input class="login-toggle" type="checkbox" id="login-toggle">
+    <label class="login-trigger" for="login-toggle">Log In</label>
+
+    <div class="login-overlay">
+        <label class="login-backdrop" for="login-toggle"
+               aria-label="Close login form"></label>
+
+        <section class="login-dialog" role="dialog" aria-labelledby="login-title">
+            <label class="login-close" for="login-toggle"
+                   aria-label="Close login form">$times;</label>
+
+            <div class="logintext"><h2 id="login-title">Log In</h2></div>
+
+            <form class="login-form">
+                <label for="login-email">Email</label>
+                <input id="login-email" type="email" required>
+
+                <label for="login-password">Password</label>
+                <input id="login-password" type="password" required>
+            </form>
+        </section>
+    </div>
+</li>
                 </li>
             </ul>
         </nav>
@@ -287,5 +330,8 @@
         if (event.key === "Escape") closeMenu();
     });
 </script>
+
+
+
 </body>
 </html
