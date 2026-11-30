@@ -1,0 +1,466 @@
+.alumni-title {
+    display: grid;
+    min-height: 193px;
+    grid-template-columns: clamp(56px, 5vw, 95px) 68px minmax(0, 1fr);
+    align-items: center;
+    padding-top: 56px;
+}
+
+.alumni-title-accent {
+    width: 100%;
+    height: 132px;
+    background: #f5d487;
+}
+
+.alumni-title-arrow {
+    z-index: 1;
+    margin-left: -40px;
+    color: #4058b9;
+    font-size: 4rem;
+    line-height: 1;
+}
+
+.alumni-title h1,
+.alumni-title h2 {
+    color: #4058b9;
+    font-size: clamp(2.5rem, 3.5vw, 4rem);
+    line-height: 1.1;
+}
+
+.alumni-network {
+    width: 90%;
+    max-width: 1720px;
+    margin: 0 auto;
+}
+
+.alumni-network-heading {
+    display: flex;
+    min-height: 160px;
+    align-items: center;
+    padding: 32px 5.4%;
+    color: #4058b9;
+    background: #f5d487;
+    font-size: clamp(1.3rem, 1.5vw, 1.65rem);
+    font-weight: 400;
+}
+
+.alumni-network-content {
+    display: grid;
+    min-height: 430px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.alumni-photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 430px;
+    object-fit: cover;
+}
+
+.alumni-network-copy {
+    display: grid;
+    align-content: center;
+    padding: 64px clamp(36px, 12vw, 226px);
+    color: #fff;
+    background: #4058b9;
+    font-size: clamp(1.05rem, 1.3vw, 1.3rem);
+    line-height: 1.75;
+}
+
+.alumni-title--connect {
+    min-height: 160px;
+    margin-top: 56px;
+    padding-top: 0;
+}
+
+.alumni-title--connect .alumni-title-accent {
+    background: #4058b9;
+}
+
+.alumni-title--connect .alumni-title-arrow {
+    color: #f5d487;
+}
+
+.alumni-form-panel {
+    width: 90%;
+    max-width: 1720px;
+    margin: 0 auto;
+    padding: 100px 4%;
+    background: #4058b9;
+}
+
+.alumni-form {
+    display: grid;
+    width: min(980px, 100%);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 28px;
+}
+
+.alumni-field {
+    display: grid;
+    min-width: 0;
+    gap: 14px;
+}
+
+.alumni-field label {
+    color: #f5d487;
+    font-size: 1.1rem;
+}
+
+.alumni-field input,
+.alumni-field textarea {
+    width: 100%;
+    min-width: 0;
+    border: 2px solid #fff;
+    border-radius: 0;
+    color: #fff;
+    background: transparent;
+    font: inherit;
+}
+
+.alumni-field input {
+    height: 50px;
+    padding: 10px 12px;
+}
+
+.alumni-field textarea {
+    min-height: 110px;
+    padding: 12px;
+    resize: vertical;
+}
+
+.alumni-field--message,
+.alumni-submit {
+    grid-column: 1 / -1;
+}
+
+.alumni-submit {
+    min-height: 54px;
+    border: 0;
+    color: #4058b9;
+    background: #f5d487;
+    font: inherit;
+    cursor: pointer;
+    transition: color 180ms ease, background-color 180ms ease;
+}
+
+.alumni-submit:hover,
+.alumni-submit:focus-visible {
+    color: #fff;
+    background: #30469f;
+}
+
+.menu-toggle-checkbox,
+.testimonial-switch {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.menu-toggle-checkbox:focus-visible + .menu-toggle {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+.testimonial-carousel {
+    position: relative;
+    width: 90%;
+    max-width: 1720px;
+    min-height: 500px;
+    aspect-ratio: 2.35 / 1;
+    margin: 56px auto 0;
+    overflow: hidden;
+    isolation: isolate;
+    background: #29211f;
+}
+
+.testimonial-photo,
+.testimonial-shade,
+.testimonial-content {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.testimonial-photo {
+    z-index: 0;
+    object-fit: cover;
+    object-position: center 35%;
+}
+
+.testimonial-shade {
+    z-index: 1;
+    background: rgb(0 0 0 / 48%);
+}
+
+.testimonial-content {
+    z-index: 2;
+}
+
+.testimonial-slide {
+    position: absolute;
+    inset: 0;
+    visibility: hidden;
+    opacity: 0;
+    transform: translateX(36px);
+    transition: opacity 420ms ease, transform 420ms cubic-bezier(0.22, 1, 0.36, 1),
+        visibility 0s linear 420ms;
+}
+
+#testimonial-1:checked ~ .testimonial-content .testimonial-slide--one,
+#testimonial-2:checked ~ .testimonial-content .testimonial-slide--two,
+#testimonial-3:checked ~ .testimonial-content .testimonial-slide--three {
+    visibility: visible;
+    opacity: 1;
+    transform: translateX(0);
+    transition-delay: 0s;
+}
+
+.testimonial-quote {
+    position: absolute;
+    top: 26%;
+    right: 24%;
+    left: 24%;
+    color: #f5d487;
+    font-size: clamp(1.05rem, 1.25vw, 1.4rem);
+    font-style: italic;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.testimonial-attribution {
+    position: absolute;
+    top: 63%;
+    right: 20%;
+    left: 20%;
+    color: #fff;
+    font-size: clamp(1rem, 1.1vw, 1.2rem);
+    line-height: 1.5;
+    text-align: center;
+}
+
+.testimonial-arrow {
+    position: absolute;
+    z-index: 3;
+    top: 50%;
+    display: none;
+    width: 52px;
+    height: 64px;
+    place-items: center;
+    color: #fff;
+    font-size: 4rem;
+    line-height: 1;
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition: color 180ms ease;
+}
+
+.testimonial-arrow:hover {
+    color: #f5d487;
+}
+
+.testimonial-arrow--previous {
+    left: 20%;
+}
+
+.testimonial-arrow--next {
+    right: 20%;
+}
+
+#testimonial-1:checked ~ .testimonial-arrow--one,
+#testimonial-2:checked ~ .testimonial-arrow--two,
+#testimonial-3:checked ~ .testimonial-arrow--three {
+    display: grid;
+}
+
+.testimonial-dots {
+    position: absolute;
+    z-index: 3;
+    bottom: 15%;
+    left: 50%;
+    display: flex;
+    gap: 14px;
+    transform: translateX(-50%);
+}
+
+.testimonial-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgb(255 255 255 / 55%);
+    cursor: pointer;
+}
+
+#testimonial-1:checked ~ .testimonial-dots .testimonial-dot--one,
+#testimonial-2:checked ~ .testimonial-dots .testimonial-dot--two,
+#testimonial-3:checked ~ .testimonial-dots .testimonial-dot--three {
+    background: #fff;
+}
+
+.testimonial-switch:focus-visible ~ .testimonial-content {
+    outline: 3px solid #fff;
+    outline-offset: -8px;
+}
+
+@media (max-width: 800px) {
+    .menu-toggle-checkbox:checked ~ #primary-navigation {
+        display: flex;
+    }
+
+    .school-nav nav .nav-links a,
+    .school-nav nav .nav-links .login-trigger {
+        color: #fff;
+    }
+
+    .dropdown {
+        position: static;
+        min-width: 0;
+        padding: 0 0 8px 16px;
+        background: transparent;
+        transform: none;
+    }
+
+    .dropdown a {
+        color: #fff;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 800px) {
+    .alumni-title {
+        min-height: 160px;
+        padding-top: 32px;
+    }
+
+    .alumni-network-content {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .alumni-photo {
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+    }
+
+    .alumni-network-copy {
+        padding: 48px clamp(24px, 8vw, 64px);
+    }
+
+    .alumni-title--connect {
+        min-height: 140px;
+        margin-top: 40px;
+        padding-top: 0;
+    }
+
+    .alumni-form-panel {
+        padding: 64px clamp(24px, 6vw, 48px);
+    }
+
+    .testimonial-arrow--previous {
+        left: 12%;
+    }
+
+    .testimonial-arrow--next {
+        right: 12%;
+    }
+}
+
+@media (max-width: 600px) {
+    .alumni-title {
+        min-height: 130px;
+        grid-template-columns: 56px 48px minmax(0, 1fr);
+        padding-top: 24px;
+    }
+
+    .alumni-title-accent {
+        height: 96px;
+    }
+
+    .alumni-title-arrow {
+        margin-left: -32px;
+        font-size: 3rem;
+    }
+
+    .alumni-title h1,
+    .alumni-title h2 {
+        font-size: clamp(2rem, 8vw, 2.8rem);
+    }
+
+    .alumni-network,
+    .alumni-form-panel,
+    .testimonial-carousel {
+        width: 100%;
+    }
+
+    .alumni-network-heading {
+        min-height: 120px;
+        padding: 28px 24px;
+    }
+
+    .alumni-network-copy {
+        padding: 36px 24px;
+    }
+
+    .alumni-title--connect {
+        min-height: 120px;
+        margin-top: 32px;
+    }
+
+    .alumni-form-panel {
+        padding: 40px 24px;
+    }
+
+    .testimonial-carousel {
+        min-height: 540px;
+        aspect-ratio: auto;
+        margin-top: 32px;
+    }
+
+    .testimonial-quote {
+        top: 23%;
+        right: 17%;
+        left: 17%;
+        font-size: 1rem;
+    }
+
+    .testimonial-attribution {
+        top: 63%;
+        right: 16%;
+        left: 16%;
+        font-size: 0.95rem;
+    }
+
+    .testimonial-arrow--previous {
+        left: 2%;
+    }
+
+    .testimonial-arrow--next {
+        right: 2%;
+    }
+
+    .testimonial-dots {
+        bottom: 10%;
+    }
+
+    .alumni-form {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .alumni-field--message,
+    .alumni-submit {
+        grid-column: auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .testimonial-slide {
+        transition: none;
+    }
+}
