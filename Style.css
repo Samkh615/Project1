@@ -408,6 +408,7 @@ a:focus-visible {
     color: inherit;
     font-size: 1.15rem;
     text-decoration: none;
+    cursor: pointer;
 }
 
 .register-link:hover {
@@ -583,16 +584,26 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
-.login-overlay {
+.login-overlay,
+.register-overlay {
     position: fixed;
     inset: 0;
     z-index: 200;
     display: none;
     place-items: center;
     padding: 20px;
+    overflow-y: auto;
 }
 
 .login-toggle:checked ~ .login-overlay {
+    display: grid;
+}
+
+.register-toggle:checked ~ .login-overlay {
+    display: none;
+}
+
+.register-toggle:checked ~ .register-overlay {
     display: grid;
 }
 
@@ -606,6 +617,8 @@ a:focus-visible {
     position: relative;
     z-index: 1;
     width: min(420px, 100%);
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
     padding: 32px;
     border-radius: 8px;
     color: #4058b9;
@@ -629,20 +642,83 @@ a:focus-visible {
     gap: 12px;
 }
 
-.login-form input {
+.register-form {
+    display: grid;
+    gap: 12px;
+}
+
+.login-form input,
+.register-form input {
     width: 100%;
     padding: 10px;
     border: 1px solid #4058b9;
     border-radius: 4px;
 }
 
-.login-form button {
+.login-form button,
+.register-form button {
+    display: block;
     margin-top: 8px;
     padding: 12px;
     border: 0;
     color: #fff;
     background: #4058b9;
     font: inherit;
+}
+
+.register-trigger {
+    position: relative;
+    display: inline-block;
+    width: fit-content;
+    margin-top: 12px;
+    padding: 0;
+    color: #294caf;
+    background: transparent;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.register-trigger::before,
+.register-trigger::after {
+    position: absolute;
+    bottom: -3px;
+    width: 50%;
+    height: 2px;
+    background: currentColor;
+    content: "";
+    pointer-events: none;
+    transform: scaleX(0);
+    transition: transform 180ms ease;
+}
+
+.register-trigger::before {
+    left: 0;
+    transform-origin: left;
+}
+
+.register-trigger::after {
+    right: 0;
+    transform-origin: right;
+}
+
+.register-trigger:hover::before,
+.register-trigger:hover::after,
+.register-toggle:focus-visible ~ .login-overlay .register-trigger::before,
+.register-toggle:focus-visible ~ .login-overlay .register-trigger::after {
+    transform: scaleX(1);
+}
+
+.register-toggle:focus-visible ~ .login-overlay .register-trigger {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .register-trigger::before,
+    .register-trigger::after {
+        transition: none;
+    }
 }
 
 @media (max-width: 1000px) {
@@ -1074,5 +1150,26 @@ a:focus-visible {
     .footer-contact p,
     .footer-links a {
         overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 500px) {
+    .site-footer {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        min-height: 0;
+        padding: 36px 20px;
+    }
+
+    .site-footer .footer-brand,
+    .site-footer .footer-contact,
+    .site-footer .footer-links {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .site-footer .footer-socials {
+        flex-wrap: wrap;
+        margin-top: 24px;
     }
 }
