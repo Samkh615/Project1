@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visit | Woodsmith School</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="visit.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <header class="school-nav">
+        <a class="brand" href="Index.html" aria-label="Woodsmith Regional School home">
+            <span class="brand-mark" aria-hidden="true">W</span>
+            <span class="brand-copy">
+                <strong>WOODSMITH</strong>
+                <span>Regional School</span>
+            </span>
+        </a>
+
+        <button class="menu-toggle" type="button"
+                aria-expanded="false"
+                aria-controls="primary-navigation"
+                aria-label="Open navigation">
+            <span class="menu-icon" aria-hidden="true">
+                <span></span><span></span><span></span>
+            </span>
+            Menu
+        </button>
+
+        <nav id="primary-navigation" aria-label="Main navigation">
+            <ul class="nav-links">
+                <li class="has-dropdown">
+                    <a href="Index.html#about">About</a>
+                    <ul class="dropdown">
+                        <li><a href="Ourschool.html">Our School</a></li>
+                        <li><a href="Faculty.html">Faculty &amp; Staff</a></li>
+                        <li><a href="Alumni.html">Alumni</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="#admission">Admission</a>
+                    <ul class="dropdown">
+                        <li><a href="request.html">Request Info</a></li>
+                        <li><a href="#visit">Visit</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="Index.html#programs">Learning</a>
+                    <ul class="dropdown">
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="after.html">After Hours</a></li>
+                        <li><a href="athletics.html">Athletics</a></li>
+                    </ul>
+                </li>
+                <li><a href="news.html">News &amp; Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="login-item">
+                    <span class="avatar" aria-hidden="true"></span>
+                    <input class="login-toggle" type="checkbox" id="login-toggle">
+                    <label class="login-trigger" for="login-toggle">Log In</label>
+
+                    <div class="login-overlay">
+                        <label class="login-backdrop" for="login-toggle"
+                               aria-label="Close login form"></label>
+                        <section class="login-dialog" role="dialog" aria-labelledby="login-title">
+                            <label class="login-close" for="login-toggle"
+                                   aria-label="Close login form">&times;</label>
+                            <div class="logintext"><h2 id="login-title">Log In</h2></div>
+                            <form class="login-form">
+                                <label for="login-email">Email</label>
+                                <input id="login-email" type="email" required>
+                                <label for="login-password">Password</label>
+                                <input id="login-password" type="password" required>
+                            </form>
+                        </section>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="visit-page" id="visit">
+        <section class="visit-heading" aria-labelledby="visit-title">
+            <span class="visit-heading-accent" aria-hidden="true"></span>
+            <span class="visit-heading-arrow" aria-hidden="true">→</span>
+            <h1 id="visit-title">Visit</h1>
+        </section>
+
+        <section class="visit-intro" aria-label="Visit introduction">
+            <p>
+                I'm a paragraph. Click here to add your own text and edit me. It’s easy.
+                Just click “Edit Text” or double click me to add your own content and
+                make changes to the font.
+            </p>
+        </section>
+
+        <section class="visit-description" aria-label="About visiting Woodsmith">
+            <p>
+                I'm a paragraph. Click here to add your own text and edit me. It’s easy.
+                Just click “Edit Text” or double click me to add your own content and
+                make changes to the font. Feel free to drag and drop me anywhere you
+                like on your page. I’m a great place for you to tell a story and let
+                your users know a little more about you.
+            </p>
+        </section>
+
+        <section class="open-campus" aria-labelledby="open-campus-title">
+            <h2 id="open-campus-title">Open Campus</h2>
+            <p>
+                I'm a paragraph. Click here to add your own text and edit me. I’m a great
+                place for you to tell a story and let your users know a little more about you.
+            </p>
+            <a class="campus-tour-button" href="#map">Book a Campus Tour</a>
+        </section>
+
+        <section class="visit-map-section" id="map" aria-label="Map and location">
+            <iframe
+                class="visit-map"
+                src="https://maps.google.com/maps?q=Woodsmith%20Regional%20School%2C%20500%20Terry%20Francine%20Street%2C%20San%20Francisco%2C%20CA%2094158&amp;z=14&amp;output=embed"
+                title="Map showing Woodsmith Regional School in San Francisco"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <section class="contact-list" aria-labelledby="contact-list-title">
+            <h2 id="contact-list-title">Contact List</h2>
+            <p>
+                I'm a paragraph. Click here to add your own text and edit me. I’m a great
+                place for you to tell a story and let your users know a little more about you.
+            </p>
+            <div class="contact-list-grid">
+                <article class="contact-list-card">
+                    <h3>General Inquiries</h3>
+                    <a href="tel:1234567890">123-456-7890</a>
+                </article>
+                <article class="contact-list-card">
+                    <h3>Enrollment Office</h3>
+                    <a href="tel:1234567890">123-456-7890</a>
+                </article>
+                <article class="contact-list-card">
+                    <h3>Parent Inquiries</h3>
+                    <a href="tel:1234567890">123-456-7890</a>
+                </article>
+                <article class="contact-list-card">
+                    <h3>Community Office</h3>
+                    <a href="tel:1234567890">123-456-7890</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+            <strong>WOODSMITH</strong>
+            <span>Regional School</span>
+        </div>
+
+        <nav class="footer-links" aria-label="School links">
+            <a href="programs.html">Programs</a>
+            <a href="request.html">Request Info</a>
+            <a href="Faculty.html">Faculty &amp; Staff</a>
+            <a href="Alumni.html">Alumni</a>
+            <a href="Ourschool.html">Our School</a>
+            <a href="visit.html">Visit</a>
+        </nav>
+
+        <nav class="footer-links" aria-label="More links">
+            <a href="contact.html">Contact</a>
+            <a href="after.html">After Hours</a>
+            <a href="athletics.html">Athletics</a>
+            <a href="news.html">News &amp; Events</a>
+            <a href="#support">Support</a>
+            <a href="visit.html#map">Map</a>
+        </nav>
+
+        <div class="footer-contact">
+            <p>500 Terry Francine Street</p>
+            <p>San Francisco, CA 94158</p>
+            <p>Phone: 123-456-7890</p>
+            <div class="footer-socials" aria-label="Social media">
+                <a href="#facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#twitter" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const header = document.querySelector(".school-nav");
+        const menuToggle = document.querySelector(".menu-toggle");
+        const navigation = document.querySelector("#primary-navigation");
+
+        function closeMenu() {
+            header.classList.remove("is-open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Open navigation");
+        }
+
+        menuToggle.addEventListener("click", () => {
+            const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+            header.classList.toggle("is-open", !isOpen);
+            menuToggle.setAttribute("aria-expanded", String(!isOpen));
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Open navigation" : "Close navigation"
+            );
+        });
+
+        navigation.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", closeMenu);
+        });
+
+        document.addEventListener("keydown", event => {
+            if (event.key === "Escape") closeMenu();
+        });
+    </script>
+</body>
+</html>

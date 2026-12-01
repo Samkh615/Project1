@@ -1,0 +1,13 @@
+.after-hours-page {
+    background: #fff;
+}
+
+.extracurricular-section {
+    padding-bottom: 130px;
+}
+
+@media (max-width: 600px) {
+    .extracurricular-section {
+        padding-bottom: 72px;
+    }
+}
