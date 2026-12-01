@@ -1,0 +1,13 @@
+.athletics-page {
+    background: #fff;
+}
+
+.sports-section {
+    padding-bottom: 130px;
+}
+
+@media (max-width: 600px) {
+    .sports-section {
+        padding-bottom: 72px;
+    }
+}
