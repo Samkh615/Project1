@@ -60,6 +60,7 @@
                     <span class="avatar" aria-hidden="true"></span>
                     <input class="login-toggle" type="checkbox" id="login-toggle">
                     <label class="login-trigger" for="login-toggle">Log In</label>
+                    <input class="login-toggle register-toggle" type="checkbox" id="register-toggle">
 
                     <div class="login-overlay">
                         <label class="login-backdrop" for="login-toggle"
@@ -73,6 +74,28 @@
                                 <input id="login-email" type="email" required>
                                 <label for="login-password">Password</label>
                                 <input id="login-password" type="password" required>
+                                <button type="button">Continue</button>
+                            </form>
+                            <label class="register-trigger" for="register-toggle" aria-haspopup="dialog" aria-controls="register-dialog">Register</label>
+                        </section>
+                    </div>
+                    <div class="register-overlay">
+                        <label class="login-backdrop" for="register-toggle"
+                               aria-label="Close registration form"></label>
+                        <section class="login-dialog" id="register-dialog" role="dialog" aria-modal="true" aria-labelledby="register-title">
+                            <label class="login-close" for="register-toggle"
+                                   aria-label="Close registration form">&times;</label>
+                            <div class="logintext"><h2 id="register-title">Create Account</h2></div>
+                            <form class="register-form">
+                                <label for="register-name">Full name</label>
+                                <input id="register-name" name="name" type="text" autocomplete="name" required>
+                                <label for="register-email">Email</label>
+                                <input id="register-email" name="email" type="email" autocomplete="email" required>
+                                <label for="register-password">Password</label>
+                                <input id="register-password" name="password" type="password" autocomplete="new-password" required>
+                                <label for="register-confirm-password">Confirm password</label>
+                                <input id="register-confirm-password" name="confirm-password" type="password" autocomplete="new-password" required>
+                                <button type="button">Create Account</button>
                             </form>
                         </section>
                     </div>

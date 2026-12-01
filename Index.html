@@ -59,6 +59,7 @@
 
     <input class="login-toggle" type="checkbox" id="login-toggle">
     <label class="login-trigger" for="login-toggle">Log In</label>
+    <input class="login-toggle register-toggle" type="checkbox" id="register-toggle">
 
     <div class="login-overlay">
         <label class="login-backdrop" for="login-toggle"
@@ -76,6 +77,28 @@
 
                 <label for="login-password">Password</label>
                 <input id="login-password" type="password" required>
+                <button type="button">Continue</button>
+            </form>
+            <label class="register-trigger" for="register-toggle" aria-haspopup="dialog" aria-controls="register-dialog">Register</label>
+        </section>
+    </div>
+    <div class="register-overlay">
+        <label class="login-backdrop" for="register-toggle"
+               aria-label="Close registration form"></label>
+        <section class="login-dialog" id="register-dialog" role="dialog" aria-modal="true" aria-labelledby="register-title">
+            <label class="login-close" for="register-toggle"
+                   aria-label="Close registration form">&times;</label>
+            <div class="logintext"><h2 id="register-title">Create Account</h2></div>
+            <form class="register-form">
+                <label for="register-name">Full name</label>
+                <input id="register-name" name="name" type="text" autocomplete="name" required>
+                <label for="register-email">Email</label>
+                <input id="register-email" name="email" type="email" autocomplete="email" required>
+                <label for="register-password">Password</label>
+                <input id="register-password" name="password" type="password" autocomplete="new-password" required>
+                <label for="register-confirm-password">Confirm password</label>
+                <input id="register-confirm-password" name="confirm-password" type="password" autocomplete="new-password" required>
+                <button type="button">Create Account</button>
             </form>
         </section>
     </div>
@@ -100,15 +123,15 @@
         <div class="page-layout">
         <aside class="sidebar">
             <nav class="side-nav" aria-label="School sections">
-                <a class="side-link" href="#programs">
+                <a class="side-link" href="programs.html">
                     <span class="side-icon" aria-hidden="true"><i class="fa-solid fa-school"></i></span>
                     <span>Academic<br>Programs</span>
                 </a>
-                <a class="side-link" href="#services">
+                <a class="side-link" href="after.html">
                     <span class="side-icon" aria-hidden="true"><i class="fa-solid fa-user-graduate"></i></span>
                     <span>Student<br>Services</span>
                 </a>
-                <a class="side-link" href="#apply">
+                <a class="side-link" href="request.html">
                     <span class="side-icon" aria-hidden="true"><i class="fa-solid fa-school-circle-check"></i></span>
                     <span>Apply<br>Now</span>
                 </a>
@@ -161,7 +184,7 @@
                 <h3>Innovation Meetup</h3>
                 <p>April 1 <span aria-hidden="true">|</span> Main campus</p>
                 <a class="event-more" href="#innovation-details">More info</a>
-                <a class="register-link" href="#register">Register Now</a>
+                <label class="register-link" for="register-toggle" aria-haspopup="dialog" aria-controls="register-dialog">Register Now</label>
             </div>
         </article>
 
@@ -175,7 +198,7 @@
                 <h3>Community Volunteer Day</h3>
                 <p>June 15 <span aria-hidden="true">|</span> Main campus</p>
                 <a class="event-more" href="#volunteer-details">More info</a>
-                <a class="register-link" href="#register">Register Now</a>
+                <label class="register-link" for="register-toggle" aria-haspopup="dialog" aria-controls="register-dialog">Register Now</label>
             </div>
         </article>
 
@@ -189,7 +212,7 @@
                 <h3>New Student Orientation</h3>
                 <p>August 5 <span aria-hidden="true">|</span> Main campus</p>
                 <a class="event-more" href="#orientation-details">More info</a>
-                <a class="register-link" href="#register">Register Now</a>
+                <label class="register-link" for="register-toggle" aria-haspopup="dialog" aria-controls="register-dialog">Register Now</label>
             </div>
         </article>
 
@@ -203,7 +226,7 @@
                     <h3>Annual Book Club Is Back</h3>
                     <p>Thu, 20 Sept <span aria-hidden="true">|</span> School campus</p>
                     <a class="event-more" href="#book-club-details">More info</a>
-                    <a class="register-link" href="#register">Register Now</a>
+                    <label class="register-link" for="register-toggle" aria-haspopup="dialog" aria-controls="register-dialog">Register Now</label>
                 </div>
             </article>
 
@@ -217,7 +240,7 @@
                     <h3>Mathematics Tutoring Program</h3>
                     <p>Mon, 03 Dec <span aria-hidden="true">|</span> School campus</p>
                     <a class="event-more" href="#math-tutoring-details">More info</a>
-                    <a class="register-link" href="#register">Register Now</a>
+                    <label class="register-link" for="register-toggle" aria-haspopup="dialog" aria-controls="register-dialog">Register Now</label>
                 </div>
             </article>
         </div>
