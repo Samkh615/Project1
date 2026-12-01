@@ -1,0 +1,212 @@
+.programs-page {
+    background: #fff;
+}
+
+.programs-title,
+.program-section-title {
+    display: grid;
+    grid-template-columns: clamp(64px, 5vw, 95px) clamp(50px, 4vw, 70px) minmax(0, 1fr);
+    align-items: center;
+    min-height: 186px;
+    padding-right: 5%;
+}
+
+.programs-title-accent,
+.program-section-accent {
+    width: 100%;
+    height: 62%;
+    align-self: end;
+}
+
+.programs-title-accent {
+    background: #f5d487;
+}
+
+.programs-title-arrow,
+.program-section-arrow {
+    justify-self: center;
+    font-size: clamp(2.4rem, 4vw, 4rem);
+    line-height: 1;
+}
+
+.programs-title-arrow {
+    color: #4058b9;
+}
+
+.programs-title h1,
+.program-section-title h2 {
+    font-size: clamp(2.5rem, 4vw, 3.75rem);
+    line-height: 1.15;
+}
+
+.programs-intro-copy {
+    display: flex;
+    min-height: 462px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    margin: 0 5%;
+    padding: 60px 5%;
+    background: #f5d487;
+    color: #111;
+    font-size: clamp(1rem, 1.15vw, 1.25rem);
+    line-height: 1.8;
+}
+
+.programs-intro-copy p {
+    max-width: 800px;
+}
+
+.program-section-title {
+    min-height: 130px;
+}
+
+.program-section-accent {
+    height: 100%;
+    background: #4058b9;
+}
+
+.program-section-arrow {
+    color: #f5d487;
+}
+
+.graduation-content {
+    display: grid;
+    width: 90%;
+    min-height: 600px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-left: 5%;
+}
+
+.graduation-content > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 600px;
+    object-fit: cover;
+}
+
+.requirements {
+    display: flex;
+    align-items: center;
+    padding: 40px clamp(36px, 10vw, 180px);
+    background: #4058b9;
+    color: #fff;
+}
+
+.requirements ul {
+    padding-left: 1.2em;
+    font-size: clamp(1rem, 1.2vw, 1.25rem);
+    line-height: 2.2;
+}
+
+.courses-section {
+    width: 90%;
+    margin: 0 auto;
+    padding: 70px 0 130px;
+}
+
+.courses-section h2 {
+    padding-bottom: 16px;
+    border-bottom: 2px solid #4058b9;
+    font-size: clamp(2rem, 2.6vw, 2.9rem);
+    line-height: 1.2;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 68px;
+    margin-top: 52px;
+}
+
+.course-card {
+    display: grid;
+    min-height: 188px;
+    place-items: center;
+    border: 2px solid #4058b9;
+    background: #f5d487;
+    color: #4058b9;
+    font-size: clamp(1.1rem, 1.4vw, 1.5rem);
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .graduation-content {
+        min-height: 480px;
+    }
+
+    .graduation-content > img {
+        min-height: 480px;
+    }
+
+    .requirements {
+        padding: 32px;
+    }
+
+    .courses-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px;
+    }
+}
+
+@media (max-width: 600px) {
+    .programs-title {
+        min-height: 140px;
+    }
+
+    .programs-title h1,
+    .program-section-title h2 {
+        font-size: clamp(1.8rem, 7vw, 2.5rem);
+    }
+
+    .programs-intro-copy {
+        min-height: 0;
+        gap: 22px;
+        padding: 36px 24px;
+        font-size: 1rem;
+    }
+
+    .program-section-title {
+        min-height: 110px;
+    }
+
+    .graduation-content {
+        width: 90%;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .graduation-content > img {
+        min-height: 320px;
+        max-height: 420px;
+    }
+
+    .requirements {
+        min-height: 360px;
+        padding: 32px 28px;
+    }
+
+    .requirements ul {
+        font-size: 1rem;
+    }
+
+    .courses-section {
+        padding: 48px 0 72px;
+    }
+
+    .courses-grid {
+        gap: 18px;
+        margin-top: 32px;
+    }
+
+    .course-card {
+        min-height: 132px;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 380px) {
+    .courses-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
