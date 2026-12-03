@@ -201,7 +201,24 @@
 
 .hero p {
     font-size: clamp(1.1rem, 2.2vw, 1.8rem);
+  font-family: "Merriweather", serif;
 }
+
+
+.merriweather {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+.press-start-2p-regular {
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
 
 body {
     font-family: Arial, sans-serif;
@@ -300,6 +317,7 @@ a:focus-visible {
 
 .intro-lead {
     font-size: clamp(1.4rem, 2vw, 1.9rem);
+    font-family: "Merriweather", serif;
 }
 
 .learn-button {
@@ -508,6 +526,7 @@ a:focus-visible {
     font-size: 1.4rem;
     text-decoration: none;
 }
+
 .site-footer {
     display: grid;
     grid-template-columns: 1.2fr 0.7fr 0.7fr 1fr;
