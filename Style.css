@@ -54,7 +54,6 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      /* No transform, no slide, no pan */
       opacity: 0;
       animation: stillSwap 8s step-end infinite;
     }
@@ -867,6 +866,7 @@ a:focus-visible {
     }
 
     .feature-photo,
+    .photo-stage,
     .feature-photo-image {
         min-height: 420px;
     }
@@ -962,6 +962,7 @@ a:focus-visible {
     }
 
     .feature-photo,
+    .photo-stage,
     .feature-photo-image {
         min-height: 320px;
     }
