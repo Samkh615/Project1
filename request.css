@@ -211,7 +211,7 @@
     background: #30469f;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 1000px) {
     .request-heading {
         min-height: 170px;
         padding-top: 48px;
@@ -230,20 +230,26 @@
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 750px) {
+    .request-heading {
+        grid-template-columns: 48px 44px minmax(0, 1fr);
+    }
+
+    .request-heading-arrow {
+        justify-self: start;
+        margin-left: -24px;
+        font-size: 2.25rem;
+    }
+}
+
+@media (max-width: 500px) {
     .request-heading {
         min-height: 130px;
-        grid-template-columns: 56px 48px minmax(0, 1fr);
         padding-top: 24px;
     }
 
     .request-heading-accent {
         height: 96px;
-    }
-
-    .request-heading-arrow {
-        margin-left: -32px;
-        font-size: 3rem;
     }
 
     .request-heading h1 {

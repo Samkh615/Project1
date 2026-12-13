@@ -308,7 +308,7 @@
     outline-offset: -8px;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 750px) {
     .menu-toggle-checkbox:checked ~ #primary-navigation {
         display: flex;
     }
@@ -332,7 +332,19 @@
     }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 750px) {
+    .alumni-title {
+        grid-template-columns: 48px 44px minmax(0, 1fr);
+    }
+
+    .alumni-title-arrow {
+        justify-self: start;
+        margin-left: -24px;
+        font-size: 2.25rem;
+    }
+}
+
+@media (max-width: 1000px) {
     .alumni-title {
         min-height: 160px;
         padding-top: 32px;
@@ -371,20 +383,14 @@
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 500px) {
     .alumni-title {
         min-height: 130px;
-        grid-template-columns: 56px 48px minmax(0, 1fr);
         padding-top: 24px;
     }
 
     .alumni-title-accent {
         height: 96px;
-    }
-
-    .alumni-title-arrow {
-        margin-left: -32px;
-        font-size: 3rem;
     }
 
     .alumni-title h1,

@@ -6,7 +6,7 @@
     padding-bottom: 130px;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 500px) {
     .extracurricular-section {
         padding-bottom: 72px;
     }

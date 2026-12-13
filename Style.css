@@ -14,6 +14,7 @@
     position: sticky;
     top: 0;
     z-index: 100;
+    animation: fadeIn 0.7s ease;
 }
 
 
@@ -58,18 +59,18 @@
       animation: stillSwap 8s step-end infinite;
     }
 
-    /* Stagger each image by 2s (25% of an 8s cycle) */
+    
     .photo-stage img:nth-child(1) {
       animation-delay: 0s;
     }
     .photo-stage img:nth-child(2) {
-      animation-delay: -6s; /* starts visible at 2s into the loop */
+      animation-delay: -6s; 
     }
     .photo-stage img:nth-child(3) {
-      animation-delay: -4s; /* starts visible at 4s into the loop */
+      animation-delay: -4s; 
     }
     .photo-stage img:nth-child(4) {
-      animation-delay: -2s; /* starts visible at 6s into the loop */
+      animation-delay: -2s; 
     }
 
     @keyframes stillSwap {
@@ -407,14 +408,16 @@ a:focus-visible {
 }
 
 .events-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 48px 30px;
 }
 
 .event-card {
     display: flex;
-    min-width: 0;
+    flex: 1 1 calc(33.333% - 20px);
+    min-width: 280px;
+    flex-wrap: wrap;
     flex-direction: column;
 }
 
@@ -525,8 +528,8 @@ a:focus-visible {
 }
 
 .news-cards {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 90px;
     width: 100%;
     margin: 0 auto 0px;
@@ -535,10 +538,13 @@ a:focus-visible {
 }
 
 .card1 {
+    flex: 1 1 calc(50% - 45px);
     width: 100%;
+    min-width: 360px;
     min-height: 681px;
     padding: 90px clamp(32px, 21%, 156px);
     display: flex;
+    flex-wrap: wrap;
     flex-direction: column;
     background: #f5d487;
     color: #4058b9;
@@ -823,7 +829,7 @@ a:focus-visible {
     }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 750px) {
     .school-nav {
         grid-template-columns: 1fr;
     }
@@ -871,18 +877,13 @@ a:focus-visible {
         min-height: 420px;
     }
 
-    .events-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 40px 24px;
-    }
-
     .event-info {
         padding-right: 4%;
         padding-left: 4%;
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 500px) {
     .brand {
         padding: 16px;
     }
@@ -976,7 +977,6 @@ a:focus-visible {
     }
 
     .events-grid {
-        grid-template-columns: minmax(0, 1fr);
         gap: 36px;
     }
 
@@ -1012,7 +1012,6 @@ a:focus-visible {
     }
 
     .news-cards {
-        grid-template-columns: minmax(0, 1fr);
         gap: 24px;
         padding: 16px;
     }
@@ -1105,7 +1104,7 @@ a:focus-visible {
     background: currentColor;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 750px) {
     .school-nav {
         grid-template-columns: minmax(0, 1fr) auto;
         align-items: center;
@@ -1180,7 +1179,7 @@ a:focus-visible {
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 500px) {
     .brand {
         min-width: 0;
         gap: 10px;
@@ -1223,6 +1222,58 @@ a:focus-visible {
     }
 }
 
+@media (max-width: 750px) {
+    .site-footer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 36px 20px;
+        min-height: 0;
+        padding: 48px 20px;
+    }
+
+    .footer-brand {
+        grid-column: 1;
+        grid-row: 1;
+        min-width: 0;
+    }
+
+    .footer-brand i {
+        font-size: 3rem;
+    }
+
+    .footer-brand strong {
+        font-size: 1.4rem;
+    }
+
+    .footer-brand span,
+    .footer-links a,
+    .footer-contact p {
+        font-size: 1rem;
+    }
+
+    .footer-links {
+        grid-row: 2;
+        min-width: 0;
+        gap: 14px;
+    }
+
+    .footer-contact {
+        grid-column: 2;
+        grid-row: 1;
+        min-width: 0;
+    }
+
+    .footer-contact p,
+    .footer-links a {
+        overflow-wrap: anywhere;
+    }
+
+    .footer-socials {
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-top: 32px;
+    }
+}
+
 @media (max-width: 500px) {
     .site-footer {
         grid-template-columns: minmax(0, 1fr);
@@ -1241,5 +1292,13 @@ a:focus-visible {
     .site-footer .footer-socials {
         flex-wrap: wrap;
         margin-top: 24px;
+    }
+}
+@keyframes fadeIn {
+    0% {
+    transform: translateY(-100%);
+    }
+    100% {
+        transform: translateY(0);
     }
 }
