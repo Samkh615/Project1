@@ -114,14 +114,16 @@
 }
 
 .courses-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 68px;
     margin-top: 52px;
 }
 
 .course-card {
     display: grid;
+    flex: 1 1 calc(25% - 51px);
+    min-width: 250px;
     min-height: 188px;
     place-items: center;
     border: 2px solid #4058b9;
@@ -131,7 +133,7 @@
     text-align: center;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
     .graduation-content {
         min-height: 480px;
     }
@@ -145,12 +147,24 @@
     }
 
     .courses-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 32px;
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 750px) {
+    .programs-title,
+    .program-section-title {
+        grid-template-columns: 48px 44px minmax(0, 1fr);
+    }
+
+    .programs-title-arrow,
+    .program-section-arrow {
+        justify-self: start;
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 500px) {
     .programs-title {
         min-height: 140px;
     }
@@ -202,11 +216,5 @@
     .course-card {
         min-height: 132px;
         padding: 12px;
-    }
-}
-
-@media (max-width: 380px) {
-    .courses-grid {
-        grid-template-columns: minmax(0, 1fr);
     }
 }

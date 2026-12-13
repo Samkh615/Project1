@@ -6,7 +6,7 @@
     padding-bottom: 130px;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 500px) {
     .sports-section {
         padding-bottom: 72px;
     }

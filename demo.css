@@ -1,0 +1,31 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+min-height: 100vh;
+    display: flex;
+flex-direction: column;
+    align-items: center;
+    justify-content: center;
+gap: clamp(5rem, 12vh, 6.25rem);
+font-family: Arial, sans-serif;
+}
+h1{
+font-size: clamp(2.5rem, 5vw, 3.75rem);
+line-height: 1.1;
+text-align: center;
+}
+button{
+width: min(248px, calc(100vw - 48px));
+height: 62px;
+border: 0;
+background: #4058b7;
+color: #fff;
+font: inherit;
+font-size: 20px;
+cursor: pointer;
+}
